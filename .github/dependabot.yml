@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: "composer"
+    directory: "/genai-anfis-dashboard"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/genai-anfis-dashboard"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directory: "/genai-anfis-llm/n3-backend"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
