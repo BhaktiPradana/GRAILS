@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e98dafd4503e084d73a5752232dc89f",
+    "content-hash": "b83dbd0fe532ca99a16f2664936bc97f",
     "packages": [
         {
             "name": "brick/math",
@@ -1652,16 +1652,16 @@
         },
         {
             "name": "laraveldaily/laravel-charts",
-            "version": "0.1.29",
+            "version": "0.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/LaravelDaily/laravel-charts.git",
-                "reference": "ed91d6e7dedabec8eb3c71cca0a22c8616faea01"
+                "reference": "78d2a5a74e92d65e361652360aa73f5c20583561"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/LaravelDaily/laravel-charts/zipball/ed91d6e7dedabec8eb3c71cca0a22c8616faea01",
-                "reference": "ed91d6e7dedabec8eb3c71cca0a22c8616faea01",
+                "url": "https://api.github.com/repos/LaravelDaily/laravel-charts/zipball/78d2a5a74e92d65e361652360aa73f5c20583561",
+                "reference": "78d2a5a74e92d65e361652360aa73f5c20583561",
                 "shasum": ""
             },
             "type": "library",
@@ -1690,9 +1690,9 @@
             "description": "Create charts and reports from Laravel",
             "support": {
                 "issues": "https://github.com/LaravelDaily/laravel-charts/issues",
-                "source": "https://github.com/LaravelDaily/laravel-charts/tree/0.1.29"
+                "source": "https://github.com/LaravelDaily/laravel-charts/tree/0.2.3"
             },
-            "time": "2022-01-04T04:41:41+00:00"
+            "time": "2023-06-28T10:36:53+00:00"
         },
         {
             "name": "league/commonmark",
@@ -8940,12 +8940,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.1"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.3.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
