@@ -1,0 +1,16 @@
+services:
+  grails-next:
+    build: .
+    container_name: grails-next-app
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Connects to Ollama running on host machine (local) or override via .env for company server
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    volumes:
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

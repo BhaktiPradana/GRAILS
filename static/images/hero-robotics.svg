@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A162E"/>
+      <stop offset="55%" stop-color="#132B54"/>
+      <stop offset="100%" stop-color="#0B4F6C"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="650" y1="80" x2="1080" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#bg)"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200"/>
+    <path d="M200 0V500M400 0V500M600 0V500M800 0V500M1000 0V500"/>
+  </g>
+  <!-- Ambient radial glow -->
+  <circle cx="910" cy="240" r="210" fill="url(#glow)"/>
+  <!-- Robotic Base -->
+  <rect x="860" y="385" width="170" height="45" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <rect x="895" y="340" width="100" height="50" rx="6" fill="url(#arm)"/>
+  <!-- Lower Arm -->
+  <path d="M935 345 L830 205 L868 178 L975 318 Z" fill="url(#arm)"/>
+  <!-- Upper Arm -->
+  <path d="M845 190 L675 235 L685 268 L855 224 Z" fill="url(#arm)"/>
+  <!-- Joints -->
+  <circle cx="945" cy="335" r="24" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="850" cy="198" r="20" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="680" cy="252" r="14" fill="#0F172A" stroke="#10B981" stroke-width="3"/>
+  <!-- End Effector / Screwing Head -->
+  <rect x="658" y="266" width="44" height="54" rx="6" fill="#334155" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <rect x="674" y="320" width="12" height="36" rx="2" fill="#38BDF8"/>
+  <!-- Workpiece & Conveyor -->
+  <rect x="540" y="375" width="260" height="22" rx="4" fill="#1E293B" stroke="#64748B"/>
+  <rect x="625" y="356" width="110" height="19" rx="3" fill="#0EA5E9" fill-opacity="0.35" stroke="#38BDF8"/>
+  <!-- Laser telemetry rings -->
+  <circle cx="680" cy="356" r="18" stroke="#10B981" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="680" cy="356" r="32" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Telemetry HUD lines -->
+  <g stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M695 240 L745 130 L820 130"/>
+    <path d="M970 335 L1035 280 L1120 280"/>
+  </g>
+  <rect x="820" y="108" width="145" height="44" rx="8" fill="#0F172A" fill-opacity="0.75" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="834" y="128" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="11">TORQUE AXIS Z1-Z7</text>
+  <text x="834" y="144" fill="#38BDF8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold">0.84 Nm • NOMINAL</text>
+</svg>
